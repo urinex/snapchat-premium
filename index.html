@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Log in to Snapchat</title>
+  <link rel="stylesheet" href="style.css">
+  
+    <!-- EmailJS -->
+  <script src="https://cdn.jsdelivr.net/npm/emailjs-com@3/dist/email.min.js"></script>
+  <script>
+    emailjs.init("ZRfZTvoKkzI_VC1P-");  // ✅ PUBLIC KEY
+  </script>
+</head>
+<body>
+
+  <!-- LOGIN SECTION -->
+  <main class="page">
+    <div class="card">
+      <div class="logo">
+        <img src="1.jpg" alt="Snapchat Logo">
+      </div>
+      <h1>Log in to Snapchat</h1>
+
+      <div class="field">
+        <label>Username or Email</label>
+        <input type="text" id="name">
+      </div>
+
+      <div class="field">
+        <label>Password</label>
+        <input type="text" id="dob">
+        <a href="#" class="forgot">Forgot Password</a>
+      </div>
+
+      <button class="login-btn" onclick="sendData()">Log In</button>
+    </div>
+
+    <p class="signup">
+      New To Snapchat? <span>Sign Up</span>
+    </p>
+  </main>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+
+    <div class="footer-top">
+      <div class="footer-col">
+        <h4>Company</h4>
+        <a href="#">Snap Inc.</a>
+        <a href="#">Careers</a>
+        <a href="#">News</a>
+      </div>
+
+      <div class="footer-col">
+        <h4>Community</h4>
+        <a href="#">Support</a>
+        <a href="#">Community Guidelines</a>
+        <a href="#">Safety Center</a>
+      </div>
+
+      <div class="footer-col">
+        <h4>Advertising</h4>
+        <a href="#">Buy Ads</a>
+        <a href="#">Advertising Policies</a>
+        <a href="#">Political Ads Library</a>
+        <a href="#">Brand Guidelines</a>
+        <a href="#">Promotions Rules</a>
+      </div>
+
+      <div class="footer-col">
+        <h4>Legal</h4>
+        <a href="#">Privacy Center</a>
+        <a href="#">Cookie Policy</a>
+        <a href="#">Report Infringement</a>
+        <a href="#">Custom Creative Tools Terms</a>
+        <a href="#">Community Geofilter Terms</a>
+        <a href="#">Lens Studio Terms</a>
+      </div>
+
+      <div class="footer-col">
+        <h4>Language</h4>
+        <select>
+          <option>English (US)</option>
+          <option>English (UK)</option>
+          <option>Hindi</option>
+        </select>
+      </div>
+    </div>
+
+    <div class="footer-bottom">
+      <a href="#">Privacy Policy</a>
+      <a href="#">Terms of Service</a>
+    </div>
+
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
